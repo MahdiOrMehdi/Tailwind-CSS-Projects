@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/output.css" />
+    <link rel="stylesheet" href="/src/input.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>تمرین انیمیشن</title>
+  </head>
+  <body class="flex justify-center items-center body animate-backgroundMove" dir="rtl">
+    <section class="w-[25rem] h-[25rem] bg-white rounded-2xl RegisterSection pt-7 animate-Start">
+      <div class="flex justify-center flex-col w-[100%] items-center mt-4">
+        <div
+          class="bg-gray-300 w-[3.5rem] h-[3.5rem] flex justify-center items-center rounded-4xl animate-bounce"
+        >
+          <i class="fas fa-user text-4xl text-gray-600"></i>
+        </div>
+        <h2 class="text-3xl">ثبت نام</h2>
+        <p>لطفا اطلاعات خود را وارد کنید</p>
+      </div>
+      <div class="w-[100%] flex justify-center items-center mt-9 flex-col gap-6">
+        <div class="relative w-[90%] flex justify-center items-cente border-bottom focus:border-b input transition-all duration-500">
+          <input type="text" class="font-inherit focus:border-none focus:outline-none w-[91%] relative right-[1rem]" placeholder="نام"/>
+          <i class="fas fa-user text-2xl absolute bottom-1 right-[-0.3rem] ml-4 text-gray-500"></i>
+        </div>
+        <div class="relative w-[90%] flex justify-center items-cente border-bottom focus:border-b input transition-all duration-500">
+          <input type="text" class="font-inherit focus:border-none focus:outline-none w-[91%] relative right-[1rem]" placeholder="آدرس"/>
+          <i class="fas fa-location-dot text-2xl absolute bottom-1 right-[-0.3rem] ml-4 text-gray-500"></i>
+        </div>
+        <div class="relative w-[90%] flex justify-center items-cente border-bottom focus:border-b input transition-all duration-500">
+          <input type="text" class="font-inherit focus:border-none focus:outline-none w-[91%] relative right-[1rem]" placeholder="رمز عبور"/>
+          <i class="fas fa-fingerprint text-2xl absolute bottom-1 right-[-0.3rem] ml-4 text-gray-500"></i>
+        </div>
+      </div>
+      <div class="w-[100%] flex items-center justify-center mt-7">
+        <button class="w-[80%] btn-primary h-[2rem] transform transition duration-500 ease-in-out hover:scale-110 font-inherit">ثبت نام</button>
+      </div>
+    </section>
+  </body>
+</html>

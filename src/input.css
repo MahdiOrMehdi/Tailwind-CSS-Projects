@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Yekan;
+  src: url(/assets/fonts/B_Yekan/Yekan.ttf);
+}
+
+@layer utilities {
+  .body {
+    background: linear-gradient(270deg, aqua, rgb(226, 43, 217));
+    background-size: 600% 600%;
+    animation-direction: alternate;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Yekan;
+  }
+}
+
+@layer utilities {
+  .font-inherit {
+    font-family: inherit;
+  }
+}
+
+@layer utilities {
+  .RegisterSection {
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.322);
+  }
+}
+
+@layer utilities {
+  .border-bottom {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.212);
+  }
+}
+
+@layer utilities {
+  .input:has(input:focus) {
+    border-bottom: 1px solid blue;
+  }
+}
+
+@layer base {
+  html {
+    @apply h-[100%] m-0 p-0;
+  }
+}
+
+@layer components {
+  .btn-primary{
+    @apply bg-blue-600 hover:bg-blue-700 text-white rounded-2xl active:bg-blue-800
+  }
+}
+
+@theme {
+  --animate-backgroundMove: backgroundMove 2s linear infinite;
+  @keyframes backgroundMove {
+    0% {
+      background-position: 0% 50%;
+    }
+    100% {
+      background-position: 25% 0%;
+    }
+  }
+}
+
+@theme {
+  --animate-Start: Start 2s 1;
+  @keyframes Start {
+    0%{
+        opacity: 0;
+        transform: translateY(50px);
+        
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+}

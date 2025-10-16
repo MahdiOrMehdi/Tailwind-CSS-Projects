@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/output.css" />
+    <title>Practice</title>
+  </head>
+  <body
+    class="md:bg-[url(/assets/images/Photo.png)] bg-cover bg-blue-200 md:h-[95vh]"
+  >
+    <!-- Header Section -->
+    <header
+      class="bg-gradient-to-r from-black to-blue-500 h-[3rem] md:h-[9vh] sticky top-0 z-50"
+    >
+      <!-- Menu -->
+      <nav class="flex gap-4 items-center justify-center h-[100%]">
+        <h6 class="text-amber-50 md:block hidden">Home</h6>
+        <h6 class="text-amber-50 md:block hidden">About Us</h6>
+        <h6 class="text-amber-50 md:block hidden">Khadamat</h6>
+        <h6 class="text-amber-50 md:block hidden">TamasBaMa</h6>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <aside
+        class="md:hidden relative pl-2 h-[100%] w-[100%] flex gap-4 items-center justify-between bottom-[3rem]"
+      >
+        <label for="Check-Input" class="absolute"
+          ><img
+            src="/assets/images/menu-alt-svgrepo-com.svg"
+            width="25rem"
+            alt=""
+        /></label>
+        <input id="Check-Input" type="checkbox" class="peer hidden" />
+        <ul
+          class="bg-gray-700/95 w-0 peer-checked:w-[80%] peer-checked:p-4 overflow-hidden absolute top-0 right-0 p-0 list-none shadow-2xl transition-all duration-1000 h-[564px] flex items-center flex-col"
+        >
+          <li class="text-amber-50">Home</li>
+          <li class="text-amber-50">About Us</li>
+          <label for="Check-Input-A" class="text-amber-50">➕ Khadamat</label>
+          <input id="Check-Input-A" type="checkbox" class="peer hidden" />
+          <ul
+            class="bg-gray-900 transition-all duration-1000 overflow-hidden w-[100%] flex flex-col items-center justify-center h-0 peer-checked:h-[5rem]"
+          >
+            <li class="text-amber-50">Home</li>
+            <li class="text-amber-50">About Us</li>
+            <li class="text-amber-50">Khadamat</li>
+          </ul>
+          <li class="text-amber-50">TamasBaMa</li>
+        </ul>
+      </aside>
+
+      <!-- Mobile Menu With Details & Summary -->
+      <!-- <details class="md:hidden w-[100%] flex justify-start pl-4">
+        <summary class="text-amber-50 list-none">
+          <img src="/assets/images/menu-alt-svgrepo-com.svg" width="25rem" alt="">
+        </summary>
+        <ul class="bg-amber-50 absolute top-8 rounded-[0.5rem] p-2 list-none shadow-2xl">
+          <li class="text-fuchsia-950">Home</li>
+          <li class="text-fuchsia-950">About Us</li>
+          <li class="text-fuchsia-950">Khadamat</li>
+          <li class="text-fuchsia-950">TamasBaMa</li>
+        </ul>
+      </details> -->
+    </header>
+
+    <!-- Main Section -->
+    <main
+      class="md:h-[78vh] bg-amber-100/40 w-[100%] flex items-start justify-center"
+    >
+      <!-- Boxes -->
+      <div
+        class="md:grid md:grid-cols-6 md:gap-2 md:w-[40rem] gap-5 md:align-middle flex flex-col items-center justify-center m-2"
+      >
+        <div
+          class="bg-[url(/assets/images/Photo.png)] bg-cover bg-center rounded-2xl border-2 md:col-start-1 md:col-end-3 md:w-[13rem] md:h-[10rem] w-[25.5rem] h-[15rem] bg-blend-multiply bg-gray-600 relative flex justify-center group transition duration-200 hover:bg-gray-400"
+        >
+          <a href="#t" class="absolute top-[0.5rem] overflow-hidden opacity-0 group-hover:opacity-100 text-center w-[6rem] transition-all duration-500 px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-900 cursor-pointer"><button>Click</button></a>
+        </div>
+        <div
+          class="bg-[url(/assets/images/Photo.png)] bg-cover bg-center rounded-2xl border-2 md:col-start-3 md:col-end-5 md:w-[13rem] md:h-[10rem] w-[25.5rem] h-[15rem] bg-blend-multiply bg-gray-600 relative flex justify-center group transition duration-200 hover:bg-gray-400"
+        ><a href="#t" class="absolute top-[0.5rem] overflow-hidden opacity-0 group-hover:opacity-100 text-center w-[6rem] transition-all duration-500 px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-900 cursor-pointer"><button>Click</button></a></div>
+        <div
+          class="bg-[url(/assets/images/Photo.png)] bg-cover bg-center rounded-2xl border-2 md:col-start-5 md:col-end-7 md:w-[13rem] md:h-[10rem] w-[25.5rem] h-[15rem] bg-blend-multiply bg-gray-600 relative flex justify-center group transition duration-200 hover:bg-gray-400"
+        ><a href="#t" class="absolute top-[0.5rem] overflow-hidden opacity-0 group-hover:opacity-100 text-center w-[6rem] transition-all duration-500 px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-900 cursor-pointer"><button>Click</button></a></div>
+        <div
+          class="bg-[url(/assets/images/Photo.png)] bg-cover bg-center rounded-2xl border-2 md:col-start-2 md:col-end-4 md:w-[13rem] md:h-[10rem] w-[25.5rem] h-[15rem] bg-blend-multiply bg-gray-600 relative flex justify-center group transition duration-200 hover:bg-gray-400"
+        ><a href="#t" class="absolute top-[0.5rem] overflow-hidden opacity-0 group-hover:opacity-100 text-center w-[6rem] transition-all duration-500 px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-900 cursor-pointer"><button>Click</button></a></div>
+        <div
+          class="bg-[url(/assets/images/Photo.png)] bg-cover bg-center rounded-2xl border-2 md:col-start-4 md:col-end-6 md:w-[13rem] md:h-[10rem] w-[25.5rem] h-[15rem] bg-blend-multiply bg-gray-600 relative flex justify-center group transition duration-200 hover:bg-gray-400"
+        ><a href="#t" class="absolute top-[0.5rem] overflow-hidden opacity-0 group-hover:opacity-100 text-center w-[6rem] transition-all duration-500 px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-900 cursor-pointer"><button>Click</button></a></div>
+      </div>
+
+      <!-- Photo Modal -->
+      <section
+        id="t"
+        class="h-[100vh] w-[30rem] flex-col gap-3 items-center justify-center bg-gray-900 z-[1000] absolute top-0 flex opacity-0 invisible target:opacity-100 target:visible transition-all duration-700"
+      >
+        <div
+          class="bg-[url(/assets/images/Photo.png)] bg-cover bg-center rounded-2xl border-2 w-[25.5rem] h-[15rem]"
+        ></div>
+        <a href="#"
+          ><button
+            class="h-[3rem] w-[3rem] border-red-700 border rounded-4xl bg-black cursor-pointer"
+          >
+            ❌
+          </button></a
+        >
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer
+      class="md:h-[13vh] h-[4rem] text-amber-50 bg-blue-800 flex gap-4 items-center justify-center"
+    >
+      Footer Content
+    </footer>
+  </body>
+</html>
